@@ -1,0 +1,16 @@
+{
+  "compatibility_date": "2025-10-08",
+  "main": "src/index.ts",
+  "name": "d1-template",
+  "upload_source_maps": true,
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_id": "ee6d32f4-0280-4cf2-a1ee-cc52ef4e5543",
+      "database_name": "chama99"
+    }
+  ],
+  "observability": {
+    "enabled": true
+  }
+}
